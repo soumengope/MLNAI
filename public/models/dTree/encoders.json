@@ -1,0 +1,57 @@
+{
+  "Race": {
+    "White": 0,
+    "Black": 1,
+    "Other": 2
+  },
+  "Marital Status": {
+    "Married": 0,
+    "Divorced": 1,
+    "Single": 2,
+    "Widowed": 3,
+    "Separated": 4
+  },
+  "T Stage": {
+    "T1": 0,
+    "T2": 1,
+    "T3": 2,
+    "T4": 3
+  },
+  "N Stage": {
+    "N1": 0,
+    "N2": 1,
+    "N3": 2
+  },
+  "6th Stage": {
+    "IIA": 0,
+    "IIIA": 1,
+    "IIIC": 2,
+    "IIB": 3,
+    "IIIB": 4
+  },
+  "differentiate": {
+    "Poorly differentiated": 0,
+    "Moderately differentiated": 1,
+    "Well differentiated": 2,
+    "Undifferentiated": 3
+  },
+  "A Stage": {
+    "Regional": 0,
+    "Distant": 1
+  },
+  "Estrogen Status": {
+    "Positive": 0,
+    "Negative": 1
+  },
+  "Progesterone Status": {
+    "Positive": 0,
+    "Negative": 1
+  },
+  "Status": {
+    "Alive": 0,
+    "Dead": 1
+  },
+  "Grade": {
+    "anaplastic; Grade IV": 0
+  }
+}

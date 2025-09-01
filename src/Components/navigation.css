@@ -1,0 +1,36 @@
+.navigation_main{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding:0.3rem 2rem;
+    background-color: rgb(229, 231, 234);
+}
+.nav_lists{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap:1.5rem;
+}
+.nav_logo{
+    display: flex;
+    align-items: center;
+    gap:1rem;
+}
+.nav_logo h1{
+    color:black;
+}
+.nav_logo img{
+    width:40px;
+    height:40px;
+}
+.nav_lists{
+    font-size:1.1rem;
+    color: black;
+}
+.nav_lists a:hover{
+    color: rgb(212, 145, 69);
+}
+.active{
+    color: blue;
+}

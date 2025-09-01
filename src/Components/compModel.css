@@ -1,0 +1,28 @@
+.model_comp{
+    width:80%;
+    padding:1rem;
+}
+.model_img{
+    text-align: center;
+    padding-bottom: 1rem;
+}
+.model_img > img{
+    width:100px;
+    height:100px;
+}
+.model_comp p{
+    padding:1rem 0rem;
+    line-height: 1.7rem;
+    font-size: 1.1rem;
+}
+.explore_model{
+    display: flex;
+    align-items: center;
+    gap:1rem;
+}
+.explore_model img{
+    margin-top:5px;
+    width:30px;
+    cursor: pointer;
+    filter: invert(100%) sepia(0%) saturate(7498%) hue-rotate(287deg) brightness(104%) contrast(100%);
+}

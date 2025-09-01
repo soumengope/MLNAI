@@ -1,0 +1,31 @@
+*, *::after, *::before{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    text-align: center;
+    color:white;
+    position: relative;
+    z-index: 1;
+    background-color: aqua;
+}
+body::after{
+     content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url('/abstract001.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    z-index: -1;
+    filter: blur(2px);
+}
+a{
+    text-decoration: none;
+    color:unset;
+}

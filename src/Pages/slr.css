@@ -1,0 +1,56 @@
+.slr_main{
+    width:80%;
+    padding-bottom:2rem;
+    margin:0 auto;
+}
+.slr_main > h1{
+    padding-top:1rem;
+    padding-bottom: 2rem;
+    font-size: 2.5rem;
+    font-weight: 600;
+    text-wrap: wrap;
+}
+.slr_controller{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap:1.5rem;
+    position: relative;
+}
+.slr_left{
+    position: sticky;
+    height: fit-content; 
+    padding-bottom:1rem;
+    background-color: rgba(39, 39, 107, 0.2);
+    box-shadow: 2px 2px 5px 2px rgba(23, 23, 23, 0.5);
+}
+.slr_left h2{
+    padding:1rem 0rem;
+}
+.slr_left input{
+    height:2rem;
+    padding:0rem 0.5rem;
+}
+.slr_left button{
+    margin:1rem 0rem;
+    cursor: pointer;
+    padding:0.2rem 0.5rem;
+}
+.slr_left p{
+    font-size: 1.1rem;
+}
+.slr_right{
+    text-align: left;
+}
+.slr_right h2{
+    padding:1rem 0rem;
+}
+.slr_right p{
+    padding:0.2rem 0rem;
+}
+.slr_right ul{
+    padding: 0.2rem;
+    list-style-position: inside;
+}
+.slr_right li{
+    padding: 0.2rem;
+}

@@ -1,0 +1,132 @@
+.home_heroSection{
+    padding:1rem;
+    background-color: rgba(39, 39, 107, 0.2);
+    box-shadow: 2px 2px 5px 2px rgba(23, 23, 23, 0.5);
+    width:80%;
+    margin:0 auto;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    text-align: left;
+    gap:2rem;
+    margin-top:1rem;
+    margin-bottom:1rem;
+}
+.heroSection_left img{
+    width: 400px;
+}
+.heroSection_right h1{
+    font-size: 2.5rem;
+    font-weight: 600;
+    text-wrap: wrap;
+}
+.heroSection_right p, .aboutThis_main p{
+    font-size:1.2rem;
+    text-wrap: wrap;
+    padding:1.5rem 0rem;
+    line-height: 1.8rem;
+}
+.explore_next{
+    display: flex;
+    align-items: center;
+    gap:1rem;
+}
+.explore_next img{
+    margin-top:5px;
+    width:30px;
+    height:30px;
+    cursor: pointer;
+    filter: invert(100%) sepia(0%) saturate(7498%) hue-rotate(287deg) brightness(104%) contrast(100%);
+}
+
+
+.featured_models,.aboutThis_main{
+    background-color: rgba(39, 39, 107, 0.2);
+    box-shadow: 2px 2px 5px 2px rgba(23, 23, 23, 0.5);
+    width:80%;
+    margin:0 auto;
+    text-align: left;
+}
+.featured_models h1,.aboutThis_main h1,.workSection_main h1{
+    text-align: center;
+    padding:1rem 0rem;
+    font-size: 2.5rem;
+    font-weight: 600;
+}
+.fModel_lists{
+    padding:1rem;
+    display:flex;
+    gap:1rem;
+}
+.fModel_next{
+    padding:0.5rem 1rem;
+}
+.fModel_next p{
+    font-size: 1.2rem;
+}
+.fModel_lists > div{
+    background-color: rgba(39, 39, 107, 0.2);
+    box-shadow: 2px 2px 5px 2px rgba(23, 23, 23, 0.5);
+}
+
+.workSection_main{
+    background-color: rgba(39, 39, 107, 0.2);
+    box-shadow: 2px 2px 5px 2px rgba(23, 23, 23, 0.5);
+    width:80%;
+    height:420px;
+    margin:0 auto;
+    margin-top:1rem;
+    padding:1rem;
+    position: relative;
+}
+.workSection_main h1{
+    padding-top: 0.5rem;
+    padding-bottom:1.5rem;
+}
+.workSection_main > p{
+    font-size: 1.2rem;
+    padding-bottom:2rem;
+}
+.works_section{
+    position: absolute;
+    bottom:1rem;
+    left:0;
+    display: flex;
+    gap:1rem;
+    padding:1rem;
+}
+.works_cards{
+    background-color: rgba(39, 39, 107, 0.2);
+    box-shadow: 2px 2px 5px 2px rgba(23, 23, 23, 0.5);
+    padding: 1rem;
+    flex: 1;
+}
+.works_cards h2{
+    font-size: 1.4rem;
+    font-weight: 600;
+    padding-bottom: 1rem;
+}
+.works_cards p{
+    line-height: 1.7rem;
+    font-size: 1.1rem;
+}
+.one, .three{
+    position: relative;
+    bottom:2rem;
+}
+
+.aboutThis_main{
+    padding:1rem;
+    margin:1rem auto;
+}
+.aboutThis_main h1{
+    text-align: left;
+    padding:0.5rem;
+    padding-bottom:1.5rem;
+}
+.aboutThis_main p{
+    padding:0.5rem;
+}
+.portfolio{
+    font-size:1.4rem;
+}
