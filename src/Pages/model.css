@@ -1,0 +1,76 @@
+.model_main{
+    width:80%;
+    padding-bottom:2rem;
+    margin:0 auto;
+}
+.model_main > h1{
+    padding-top:1rem;
+    padding-bottom: 2rem;
+    font-size: 2.5rem;
+    font-weight: 600;
+    text-wrap: wrap;
+}
+.model_controller{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap:1.5rem;
+    position: relative;
+}
+.model_left{
+    position: sticky;
+    height: fit-content; 
+    padding-bottom:1rem;
+    background-color: rgba(39, 39, 107, 0.2);
+    box-shadow: 2px 2px 5px 2px rgba(23, 23, 23, 0.5);
+    text-align: left;
+}
+.model_left h2{
+    padding:1rem 0rem;
+}
+.model_left input, .model_left select{
+    height:2rem;
+    padding:0rem 0.5rem;
+    margin:0rem 0.5rem;
+    width:9rem;
+}
+.model_left label{
+    display: block;
+    padding:0rem 0.5rem;
+}
+.model_left button{
+    width:9rem;
+    cursor: pointer;
+    padding:0.5rem 0.5rem;
+    margin-left:0.5rem;
+    margin-top:1rem;
+    font-size: 1rem;
+}
+.model_left p{
+    font-size: 1.1rem;
+}
+.model_right{
+    text-align: left;
+}
+.model_right h2{
+    padding:1rem 0rem;
+}
+.model_right p{
+    padding:0.2rem 0rem;
+}
+.model_right ul{
+    padding: 0.2rem;
+    list-style-position: inside;
+}
+.model_right li{
+    padding: 0.2rem;
+}
+.form_controller{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:0.5rem;
+    padding:1rem;
+}
+.para{
+    margin:1rem 0rem;
+    text-align: center;
+}

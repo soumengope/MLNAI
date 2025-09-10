@@ -111,7 +111,6 @@ function MultipleLinearReg() {
                         <div className='form_separation'>
                         <label>Country</label>
                         <select name="country" value={formData.country} onChange={inputChange}>
-                            <option value="">Select Country</option>
                             <option value="Algeria">Algeria</option>
                             <option value="Brazil">Brazil</option>
                             <option value="Canada">Canada</option>
@@ -125,7 +124,6 @@ function MultipleLinearReg() {
                         <div className='form_separation'>
                             <label>Status</label>
                             <select name="status" value={formData.status} onChange={inputChange}>
-                                <option value="">Select status</option>
                                 <option value="Developing">Developing</option>
                                 <option value="Developed">Developed</option>
                             </select>
@@ -238,7 +236,7 @@ function MultipleLinearReg() {
                     <ul>
                     <li>Collected a dataset with multiple features (X₁, X₂, …, Xn).</li>
                     <li>Used TensorFlow.js with Node.js to train the model.</li>
-                    <li>TThe model learned by minimizing Mean Squared Error (MSE).</li>
+                    <li>The model learned by minimizing Mean Squared Error (MSE).</li>
                     <li>Saved the trained model as .json + weight files.</li>
                     <li>Imported it into React.js frontend for predictions.</li>
                     </ul>
