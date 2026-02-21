@@ -54,3 +54,11 @@
 .slr_right li{
     padding: 0.2rem;
 }
+@media screen and (max-width: 768px) {
+    .slr_main {
+        width: 95%;
+    }
+    .slr_controller {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}

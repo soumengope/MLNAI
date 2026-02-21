@@ -74,3 +74,12 @@
     margin:1rem 0rem;
     text-align: center;
 }
+
+@media screen and (max-width: 768px) {
+    .model_main{
+        width:95%;
+    }
+    .model_controller {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}

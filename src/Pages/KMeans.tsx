@@ -1,4 +1,4 @@
-import "./model.css";
+import "./kmrf.css";
 import React, { useState } from "react";
 import * as tf from "@tensorflow/tfjs";
 

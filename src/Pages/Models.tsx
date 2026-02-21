@@ -10,12 +10,12 @@ function Models() {
         <div className="models_main">
             <h1>Let's explore every Model</h1>
             <div className="model_lists">
-                <SimpleReg />
-                <MulReg />
-                <LogReg />
-                <DesTree />
-                <RanFor />
-                <Kmean />
+                <div className='slr'><SimpleReg /></div>
+                <div className='mlr'><MulReg /></div>
+                <div className='lr'><LogReg /></div>
+                <div className='dt'><DesTree /></div>
+                <div className='rf'><RanFor /></div>
+                <div className='km'><Kmean /></div>
             </div>
         </div>
     );

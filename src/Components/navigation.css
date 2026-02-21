@@ -34,3 +34,27 @@
 .active{
     color: blue;
 }
+
+@media screen and (max-width: 768px) {
+    .navigation_main{
+        flex-direction: column;
+        justify-content: center;
+    }
+    .nav_logo{
+        display: flex;
+        align-items: center;
+    }
+    .nav_logo h1{
+        font-size:1rem;
+    }
+    .nav_logo img{
+        width:30px;
+        height:30px;
+    }
+    .nav_lists {
+        margin-top:1.5rem;
+        margin-bottom: 0.5rem;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}

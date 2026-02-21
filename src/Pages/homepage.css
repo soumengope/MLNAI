@@ -130,3 +130,65 @@
 .portfolio{
     font-size:1.4rem;
 }
+.slr, .dt, .lr, .km, .mlr, .rf{
+    animation: unset;
+}
+
+@media screen and (max-width: 768px) {
+    .home_heroSection {
+        width:95%;
+        flex-direction: column;
+        text-align: center;
+    }
+    .heroSection_left img {
+        width: 100%;
+        height: auto;
+    }
+    .heroSection_right h1 {
+        font-size: 2rem;
+    }
+    .heroSection_right p, .aboutThis_main p {
+        font-size: 1rem;
+    }
+    .explore_next img {
+        width: 25px;
+        height: 25px;
+    }
+    .featured_models h1, .aboutThis_main h1, .workSection_main h1 {
+        font-size: 2rem;
+    }
+    .fModel_lists {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .works_section {
+        flex-direction: column;
+    }
+    .works_cards {
+        margin-bottom: 1rem;
+    }
+    .featured_models,.aboutThis_main{
+        width:95%;
+    }
+    .workSection_main{
+        width:95%;
+        height:auto;
+        position: unset;
+    }
+    .workSection_main h1{
+        padding-top: 0.5rem;
+        padding-bottom:1.5rem;
+    }
+    .workSection_main > p{
+        font-size: 1.2rem;
+        padding-bottom:2rem;
+    }
+    .works_section{
+        position:unset;
+    }
+    .one, .three{
+        position: unset;
+        bottom:0rem;
+    }
+}

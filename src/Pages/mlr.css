@@ -77,3 +77,15 @@
     margin:1rem 0rem;
     text-align: center;
 }
+
+@media screen and (max-width: 768px) {
+    .mlr_main{
+        width:95%;
+    }
+    .mlr_controller {
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .form_controller{
+        grid-template-columns: repeat(1,1fr);
+    }
+}   

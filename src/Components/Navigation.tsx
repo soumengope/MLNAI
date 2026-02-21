@@ -23,10 +23,7 @@ function Navigation() {
                     <Link to={'/models'}>Models</Link>
                 </div>
                 <div className={`nav_items ${location.pathname==='/portfolio' ? 'active' : ''}`}>
-                    <Link to={'/portfolio'}>Portfolio</Link>
-                </div>
-                <div className={`nav_items ${location.pathname==='/about' ? 'active' : ''}`}>
-                    <Link to={'/about'}>About</Link>
+                    <Link  to={'https://soumengop.vercel.app/'}>Portfolio</Link>
                 </div>
             </div>
         </div>

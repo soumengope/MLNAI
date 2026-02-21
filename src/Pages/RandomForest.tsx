@@ -1,4 +1,4 @@
-import './models.css';
+import './kmrf.css';
 import { useEffect, useState } from "react";
 import { RandomForestClassifier } from "ml-random-forest";
 
